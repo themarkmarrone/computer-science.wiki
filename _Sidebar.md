@@ -15,4 +15,4 @@
   - [OAuth](https://github.com/themarkmarrone/computer-science/wiki/OAuth)
   - [OpenID Connect](https://github.com/themarkmarrone/computer-science/wiki/Openid-Connect)
 - [Man in the middle](https://github.com/themarkmarrone/computer-science/wiki/man-in-the-middle)
-- [XSS](https://github.com/themarkmarrone/computer-science/wiki/xss)
+- [CSRF](https://github.com/themarkmarrone/computer-science/wiki/CSRF)
