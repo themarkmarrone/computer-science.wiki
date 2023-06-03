@@ -1,6 +1,6 @@
 # Cross-site request forgery
 
-This is an attack vector aimed specifically at automatically authenticating requests. The [Basic authentication, Cookies, and OAuth](https://github.com/themarkmarrone/computer-science/wiki/Auth-Types.md) are vulnerable to this attack.
+This is an attack vector aimed specifically at automatically authenticating requests. The [Basic authentication, Cookies, and OAuth](https://github.com/themarkmarrone/computer-science/wiki/Auth-types) are vulnerable to this attack.
 
 It's typically performed by creating a malicious link (button, form, web page, or any) and inducing the user to interact with this link. This way user unintentionally requests an app he is already logged in to. Such a request may change credentials or perform a banking transaction.
 
