@@ -1,6 +1,7 @@
 ## Table of contents
 
-### [Home](https://github.com/themarkmarrone/computer-science/wiki)
+### Home
+- [Home Page](https://github.com/themarkmarrone/computer-science/wiki)
 
 ### Programming Paradigms
 
