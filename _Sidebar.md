@@ -1,5 +1,7 @@
 ## Table of contents
 
+### [Home](https://github.com/themarkmarrone/computer-science/wiki)
+
 ### Programming Paradigms
 
 ### Communication Protocols
