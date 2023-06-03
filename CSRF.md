@@ -17,4 +17,4 @@ The most robust way to defend against CSRF attacks is to include a CSRF token wi
 * Strictly validated in every case before the relevant action is executed.
 
 ## _Links_
-[Cross-site request forgery (CSRF)](https://portswigger.net/web-security/csrf){:target="_blank"}
+[Cross-site request forgery (CSRF)](https://portswigger.net/web-security/csrf)
