@@ -2,7 +2,7 @@
 
 1. [**Broken Access Control**](https://owasp.org/Top10/A01_2021-Broken_Access_Control/) (Broken Authorization) It's typically wrong implemented, forgotten or incomplete control of authorized user's privileges. Use the following advices: with the only exception of public APIs deny all by default, implement access control mechanism, restrict access on OS level, log failures, invalidate tokens on a server.
 
-2. [**Cryptographic Failures]**(https://owasp.org/Top10/A02_2021-Cryptographic_Failures/) revealing such data as financial, healthcare, PII. With such data, attackers may conduct credit card fraud, identity theft, or other crimes. To protect: first, classify data processed, stored or transmitted, second, don't store them unnecessarily, third encrypt them properly either at rest or in transit.
+2. [**Cryptographic Failures**](https://owasp.org/Top10/A02_2021-Cryptographic_Failures/) revealing such data as financial, healthcare, PII. With such data, attackers may conduct credit card fraud, identity theft, or other crimes. To protect: first, classify data processed, stored or transmitted, second, don't store them unnecessarily, third encrypt them properly either at rest or in transit.
 
 3. [**Injection**](https://owasp.org/Top10/A03_2021-Injection/) (SQL, NoSQL, LDAP, OS) occurs when untrusted data is sent to an interpreter as part of a command or query. Filtering and validating untrusted input, escaping special characters are effective protective measures.
 
