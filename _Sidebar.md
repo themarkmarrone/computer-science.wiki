@@ -18,3 +18,4 @@
 - [CORS](https://github.com/themarkmarrone/computer-science/wiki/CORS)
 - [CSP](https://github.com/themarkmarrone/computer-science/wiki/CSP)
 - [CSRF](https://github.com/themarkmarrone/computer-science/wiki/CSRF)
+- [OWASP Top 10](https://github.com/themarkmarrone/computer-science/wiki/OWASP)
