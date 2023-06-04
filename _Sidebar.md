@@ -12,7 +12,7 @@
   - [Basic Authentication](https://github.com/themarkmarrone/computer-science/wiki/Basic-Authentication)
   - [Digest Authentication](https://github.com/themarkmarrone/computer-science/wiki/Digest-Access-Authentication)
   - [Token-based Authentication/JWT](https://github.com/themarkmarrone/computer-science/wiki/Token-Based-Authentication)
-  - [OAuth](https://github.com/themarkmarrone/computer-science/wiki/OAuth)
+  - [OAuth and OpenId](https://github.com/themarkmarrone/computer-science/wiki/OAuth-and-openId)
   - [OpenID Connect](https://github.com/themarkmarrone/computer-science/wiki/Openid-Connect)
 - [Man in the middle](https://github.com/themarkmarrone/computer-science/wiki/man-in-the-middle)
 - [CSRF](https://github.com/themarkmarrone/computer-science/wiki/CSRF)
