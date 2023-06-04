@@ -1,14 +1,23 @@
 # Auth types
 
+## Authentication vs Authorization
+Authentication is the process of verifying the credentials of a user or device attempting to access a restricted system. Authorization, meanwhile, is the process of verifying whether the user or device is allowed to perform certain tasks on the given system.
+
+Put simply:
+
+- Authentication: _Who are you?_
+- Authorization: _What can you do?_
+Authentication comes before authorization. That is, a user must be valid before they are granted access to resources based on their authorization level. The most common way of authenticating a user is via username and password. Once authenticated, different roles such as admin, moderator, etc. are assigned to them which grants them special privileges to the system.
+
 In the context of web applications and APIs, authentication refers to the process of verifying the identity of users or clients before granting them access to protected resources. 
 
-There are several common authentication types used in web development:
+## Common authentication types used in web development:
 
 - [***Basic Authentication***](https://github.com/themarkmarrone/computer-science/wiki/Basic-Authentication): Basic Authentication is a simple authentication scheme where the client sends the username and password in plain text as part of the HTTP headers. While easy to implement, it lacks security as the credentials are transmitted without encryption.
 
 - [***Digest Authentication***](https://github.com/themarkmarrone/computer-science/wiki/Digest-Access-Authentication): Digest Authentication is an improvement over Basic Authentication that addresses the security shortcomings. It uses a challenge-response mechanism where the server sends a nonce (a unique value) to the client, which combines it with the username, password, and other request details to create a hash. This hash is sent back to the server for verification.
 
-- [***Session-based Authentication***](https://github.com/themarkmarrone/computer-science/wiki/Session-Based-Authentication)
+- [***Session-based Authentication***](https://github.com/themarkmarrone/computer-science/wiki/Session-Based-Authentication): It involves creating a session for each authenticated user on the server and using session identifiers to track and maintain the user's authenticated state.
 
 - [***Token-based Authentication***](https://github.com/themarkmarrone/computer-science/wiki/Token-Based-Authentication): Token-based authentication involves issuing a token to the client upon successful login or authentication. The client includes this token in subsequent requests to access protected resources. The server validates the token to determine the client's identity and permissions. This approach is stateless as the server does not need to store session information.
 
@@ -49,5 +58,5 @@ Browser stores cookie and provide future requests to the same server with Cookie
 - **Lax** - default, is sent when a user is navigating to the origin site from an external site and isn't sent for other cross-origin requests
 - **None** - a cookie is sent for both same-site and cross-origin requests, only works with the Secure attribute
 
-### _Links_
+## _Links_
 [Web Authentication Methods Compared](https://testdriven.io/blog/web-authentication-methods/)
