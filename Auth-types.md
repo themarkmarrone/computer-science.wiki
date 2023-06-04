@@ -47,10 +47,10 @@ Browser stores cookie and provide future requests to the same server with Cookie
 
 ### Set-cookie attributes
 
-- **Expires**=<date>
-- **Max-Age**=<number-of-seconds> (has precedence over Expires)
-- **Domain**=<domain-value>
-- **Path**=<path-value>
+- **Expires**=`<date>`
+- **Max-Age**=`<number-of-seconds>` (has precedence over Expires)
+- **Domain**=`<domain-value>`
+- **Path**=`<path-value>`
 - **Secure** - only for https: requests (except on localhost)
 - **HttpOnly** - with no access for the client's JavaScript to this cookie
 - **SameSite** - controls whether a cookie is sent with cross-origin requests
