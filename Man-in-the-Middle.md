@@ -6,7 +6,7 @@ The MITM is an attack with an interceptor in between two communicating hosts.
 ## Types
 * **Rogue Access Point**. Devices equipped with wireless cards will often try to auto-connect to the access point that is emitting the strongest signal. Attackers can set up their own wireless access point and trick nearby devices to join its domain.
 
-* **ARP Spoofing**. See [ARP](https://github.com/themarkmarrone/computer-science/wiki/ARP.md) page.
+* **ARP Spoofing**. See [ARP](https://github.com/themarkmarrone/computer-science/wiki/ARP) page.
 
 * **mDNS Spoofing**. Multicast DNS is similar to DNS, but it’s done on a local area network (LAN) using a broadcast like ARP. This makes it a perfect target for spoofing attacks. Devices such as TVs, printers, and entertainment systems make use of this protocol since they are typically on trusted networks.
 
