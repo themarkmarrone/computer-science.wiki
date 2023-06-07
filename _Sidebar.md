@@ -6,6 +6,7 @@
 ### Programming Paradigms
 
 ### Communication Protocols
+- [ARP](https://github.com/themarkmarrone/computer-science/wiki/ARP)
 
 ### Security Basics
 - [Auth Types](https://github.com/themarkmarrone/computer-science/wiki/Auth-types)
