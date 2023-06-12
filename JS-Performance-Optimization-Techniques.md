@@ -21,5 +21,5 @@
 * ***Profiling and Performance Monitoring***: Use browser developer tools to profile and analyze your JavaScript code's performance. Identify performance bottlenecks and optimize areas that have the most significant impact.
 
 ## _Links_
-[Improve javascript performance](https://nodesource.com/blog/improve-javascript-performance/)
-[JavaScript Performance](https://developer.mozilla.org/en-US/docs/Learn/Performance/JavaScript)
+* [Improve javascript performance](https://nodesource.com/blog/improve-javascript-performance/)
+* [JavaScript Performance](https://developer.mozilla.org/en-US/docs/Learn/Performance/JavaScript)
