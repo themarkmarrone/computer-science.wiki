@@ -22,3 +22,4 @@
 
 ## _Links_
 [Improve javascript performance](https://nodesource.com/blog/improve-javascript-performance/)
+[JavaScript Performance](https://developer.mozilla.org/en-US/docs/Learn/Performance/JavaScript)
