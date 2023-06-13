@@ -29,4 +29,11 @@
 - [JS Performance Optimization Techniques](https://github.com/themarkmarrone/computer-science/wiki/JS-Performance-Optimization-Techniques)
 - [Network optimizations](https://github.com/themarkmarrone/computer-science/wiki/Network-optimizations)
 - [Memory leaks](https://github.com/themarkmarrone/computer-science/wiki/Memory-leaks)
-
+- [Core Web Vitals](https://github.com/themarkmarrone/computer-science/wiki/Core-Web-Vitals)
+- [Critical Rendering Path](https://github.com/themarkmarrone/computer-science/wiki/Critical-Rendering-Path)
+- [High performant animations](https://github.com/themarkmarrone/computer-science/wiki/High-performant-animations)
+- [Layout thrashing](https://github.com/themarkmarrone/computer-science/wiki/Layout-thrashing)
+- [RAIL Model](https://github.com/themarkmarrone/computer-science/wiki/RAIL-Model)
+- [PRPL pattern](https://github.com/themarkmarrone/computer-science/wiki/PRPL-pattern)
+- [V8 hidden classes](https://github.com/themarkmarrone/computer-science/wiki/V8-hidden-classes)
+- [Web workers, Service workers](https://github.com/themarkmarrone/computer-science/wiki/Web-workers)
