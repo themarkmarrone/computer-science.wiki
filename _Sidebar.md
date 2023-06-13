@@ -1,14 +1,17 @@
 ## Table of contents
 
 ### Home
+
 - [Home Page](https://github.com/themarkmarrone/computer-science/wiki)
 
 ### Programming Paradigms
 
 ### Communication Protocols
+
 - [ARP](https://github.com/themarkmarrone/computer-science/wiki/ARP)
 
 ### Security Basics
+
 - [Auth Types](https://github.com/themarkmarrone/computer-science/wiki/Auth-types)
   - [Basic Authentication](https://github.com/themarkmarrone/computer-science/wiki/Basic-Authentication)
   - [Digest Authentication](https://github.com/themarkmarrone/computer-science/wiki/Digest-Access-Authentication)
@@ -20,3 +23,10 @@
 - [CSP](https://github.com/themarkmarrone/computer-science/wiki/CSP)
 - [CSRF](https://github.com/themarkmarrone/computer-science/wiki/CSRF)
 - [OWASP Top 10](https://github.com/themarkmarrone/computer-science/wiki/OWASP)
+
+### Performance Optimizations
+- [Performance measurement and profiling](https://github.com/themarkmarrone/computer-science/wiki/Performance-measurement-and-profiling)
+- [JS Performance Optimization Techniques](https://github.com/themarkmarrone/computer-science/wiki/JS-Performance-Optimization-Techniques)
+- [Network optimizations](https://github.com/themarkmarrone/computer-science/wiki/Network-optimizations)
+- [Memory leaks](https://github.com/themarkmarrone/computer-science/wiki/Memory-leaks)
+
