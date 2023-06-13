@@ -112,6 +112,7 @@ Browser calculates them watching something like <link rel="preload" as css ...>
 - idle
 
 ## _Links_
-[Critical rendering path](https://developer.mozilla.org/en-US/docs/Web/Performance/Critical_rendering_path)
-[How browsers work](https://developer.mozilla.org/en-US/docs/Web/Performance/How_browsers_work)
-[Critical rendering path - Crash course on web performance (Fluent 2013)](https://www.youtube.com/watch?v=PkOBnYxqj3k)
+
+- [Critical rendering path](https://developer.mozilla.org/en-US/docs/Web/Performance/Critical_rendering_path)
+- [How browsers work](https://developer.mozilla.org/en-US/docs/Web/Performance/How_browsers_work)
+- [Critical rendering path - Crash course on web performance (Fluent 2013)](https://www.youtube.com/watch?v=PkOBnYxqj3k)
