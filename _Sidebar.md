@@ -37,3 +37,4 @@
 - [PRPL pattern](https://github.com/themarkmarrone/computer-science/wiki/PRPL-pattern)
 - [V8 hidden classes](https://github.com/themarkmarrone/computer-science/wiki/V8-hidden-classes)
 - [Web workers, Service workers](https://github.com/themarkmarrone/computer-science/wiki/Web-workers)
+- [Event Loop](https://github.com/themarkmarrone/computer-science/wiki/Event-Loop)
