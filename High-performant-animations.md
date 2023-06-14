@@ -17,3 +17,4 @@
 
 ## _Links_
 - [Animations and performance](https://web.dev/animations-and-performance/)
+- [Rendering performance](https://web.dev/rendering-performance/)
