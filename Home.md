@@ -5,11 +5,15 @@ Inspired and borrowed some of the materials from [Alexander Teplov Wiki](https:/
 
 # Table of contents 
 
-## Programming Paradigms
+### Programming Paradigms
 
-## Communication Protocols
+### Communication Protocols
 
-## Security Basics
+- [ARP](https://github.com/themarkmarrone/computer-science/wiki/ARP)
+- [TLS](https://github.com/themarkmarrone/computer-science/wiki/TLS)
+
+### Security Basics
+
 - [Auth Types](https://github.com/themarkmarrone/computer-science/wiki/Auth-types)
   - [Basic Authentication](https://github.com/themarkmarrone/computer-science/wiki/Basic-Authentication)
   - [Digest Authentication](https://github.com/themarkmarrone/computer-science/wiki/Digest-Access-Authentication)
@@ -20,4 +24,29 @@ Inspired and borrowed some of the materials from [Alexander Teplov Wiki](https:/
 - [CORS](https://github.com/themarkmarrone/computer-science/wiki/CORS)
 - [CSP](https://github.com/themarkmarrone/computer-science/wiki/CSP)
 - [CSRF](https://github.com/themarkmarrone/computer-science/wiki/CSRF)
+- [OWASP Top 10](https://github.com/themarkmarrone/computer-science/wiki/OWASP)
+
+### Performance Optimizations
+
+- [Performance measurement and profiling](https://github.com/themarkmarrone/computer-science/wiki/Performance-measurement-and-profiling)
+- [JS Performance Optimization Techniques](https://github.com/themarkmarrone/computer-science/wiki/JS-Performance-Optimization-Techniques)
+- [Network optimizations](https://github.com/themarkmarrone/computer-science/wiki/Network-optimizations)
+- [Memory leaks](https://github.com/themarkmarrone/computer-science/wiki/Memory-leaks)
+- [Core Web Vitals](https://github.com/themarkmarrone/computer-science/wiki/Core-Web-Vitals)
+- [Critical Rendering Path](https://github.com/themarkmarrone/computer-science/wiki/Critical-Rendering-Path)
+- [High performant animations](https://github.com/themarkmarrone/computer-science/wiki/High-performant-animations)
+- [Layout thrashing](https://github.com/themarkmarrone/computer-science/wiki/Layout-thrashing)
+- [RAIL Model](https://github.com/themarkmarrone/computer-science/wiki/RAIL-Model)
+- [PRPL pattern](https://github.com/themarkmarrone/computer-science/wiki/PRPL-pattern)
+- [V8 hidden classes](https://github.com/themarkmarrone/computer-science/wiki/V8-hidden-classes)
+- [Web workers, Service workers](https://github.com/themarkmarrone/computer-science/wiki/Web-workers)
+- [Event Loop](https://github.com/themarkmarrone/computer-science/wiki/Event-Loop)
+
+### Web App Technologies
+
+- [SSR vs CSR](https://github.com/themarkmarrone/computer-science/wiki/SSR-vs-CSR)
+- [MPA vs SPA](https://github.com/themarkmarrone/computer-science/wiki/MPA-vs-SPA)
+- [PWA](https://github.com/themarkmarrone/computer-science/wiki/PWA)
+- [Monorepos](https://github.com/themarkmarrone/computer-science/wiki/Monorepos)
+- [Micro Front-end](https://github.com/themarkmarrone/computer-science/wiki/Micro-Front-end)
 
