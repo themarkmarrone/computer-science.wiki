@@ -9,6 +9,7 @@
 ### Communication Protocols
 
 - [ARP](https://github.com/themarkmarrone/computer-science/wiki/ARP)
+- [TLS](https://github.com/themarkmarrone/computer-science/wiki/TLS)
 
 ### Security Basics
 
