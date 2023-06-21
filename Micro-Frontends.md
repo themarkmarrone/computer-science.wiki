@@ -55,6 +55,40 @@ Unlike with build-time integration, we can deploy each of the bundle.js files in
 
 ### Run-time integration via Web Components
 
+One variation to the previous approach is for each micro frontend to define an HTML custom element for the container to instantiate, instead of defining a global function for the container to call.
+
+## Common for all parts things
+
+### Styling
+
+BEM, pre-processor, CSS modules, CSS-in-JS. Use any approach to avoid collisions.
+
+### Shared component libraries
+
+Let the teams create their own components and after a while, some of them could be moved to the library. Keep there dumb components only with a UI (not business) logic. There should be someone dedicated to take care of the library.
+
+### Cross-application communication
+
+It's better to have them communicate as little as possible. You may do it these ways:
+
+1. Custom events allow micro frontends to communicate indirectly.
+2. The React model of passing callbacks and data from the container application to the micro frontends.
+3. Use the address bar as a communication mechanism.
+Avoid having any shared state.
+
+You could implement some form of consumer-driven contracts so that each micro frontend can specify what it requires from other micro frontends.
+
+### Backend communication
+
+One pattern that helps here is the BFF pattern, where each frontend application has a corresponding backend whose purpose is solely to serve the needs of that frontend.
+
+The guiding principle here is that the team building a particular micro frontend shouldn't have to wait for other teams to build things for them. So if every new feature added to a micro frontend also requires backend changes, that's a strong case for a BFF, owned by the same team.
+
+### Testing
+
+The obvious peculiarity is an integration testing of the various micro-frontends with the container application.
+
+Use unit tests to cover low-level business logic and rendering logic, and functional/end-to-end tests just to validate that the page is assembled correctly.
 
 Links
 - [Micro Frontends Fowler Article](https://martinfowler.com/articles/micro-frontends.html)
