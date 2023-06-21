@@ -47,4 +47,4 @@
 - [MPA vs SPA](https://github.com/themarkmarrone/computer-science/wiki/MPA-vs-SPA)
 - [PWA](https://github.com/themarkmarrone/computer-science/wiki/PWA)
 - [Monorepos](https://github.com/themarkmarrone/computer-science/wiki/Monorepo)
-- [Micro Front-end](https://github.com/themarkmarrone/computer-science/wiki/Micro-Front-end)
+- [Micro Frontends](https://github.com/themarkmarrone/computer-science/wiki/Micro-Frontends)
