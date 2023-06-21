@@ -48,3 +48,6 @@
 - [PWA](https://github.com/themarkmarrone/computer-science/wiki/PWA)
 - [Monorepos](https://github.com/themarkmarrone/computer-science/wiki/Monorepo)
 - [Micro Frontends](https://github.com/themarkmarrone/computer-science/wiki/Micro-Frontends)
+- [CSS Methodologies](https://github.com/themarkmarrone/computer-science/wiki/CSS-Methodologies)
+- [How to choose next project framework?](https://github.com/themarkmarrone/computer-science/wiki/Choice-of-framework)
+- [Angular vs React vs Vue](https://github.com/themarkmarrone/computer-science/wiki/frameworks)
