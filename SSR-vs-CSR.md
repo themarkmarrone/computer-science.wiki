@@ -38,3 +38,6 @@
 - HTML doc will be bigger
 - The page is viewable sooner, but it’s not interactive and in the beginning, a user has to wait until react will be done executing
 - Full page reload after routes change
+
+## _Links_
+- [SSR vs CSR (kb Epam)](https://kb.epam.com/display/EPMCJSCC/SSR+vs+CSR)
