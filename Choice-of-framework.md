@@ -18,3 +18,6 @@ Consider next:
 - production case studies
 - team background/level of knowledge
 - SSR support
+
+## _Links_
+[Front-end frameworks popularity (React, Vue, Angular and Svelte)](https://gist.github.com/tkrotoff/b1caa4c3a185629299ec234d2314e190)
