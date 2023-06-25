@@ -54,5 +54,6 @@
 
 ### Cloud development
 
+- [Cloud Development](https://github.com/themarkmarrone/computer-science/wiki/Cloud-development)
 - [IaaS, PaaS and SaaS](https://github.com/themarkmarrone/computer-science/wiki/IaaS-PaaS-SaaS)
 - [Top Cloud Service Providers](https://github.com/themarkmarrone/computer-science/wiki/Cloud-providers)
