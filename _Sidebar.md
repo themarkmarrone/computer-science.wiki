@@ -51,3 +51,7 @@
 - [CSS Methodologies](https://github.com/themarkmarrone/computer-science/wiki/CSS-Methodologies)
 - [How to choose next project framework?](https://github.com/themarkmarrone/computer-science/wiki/Choice-of-framework)
 - [Angular vs React vs Vue](https://github.com/themarkmarrone/computer-science/wiki/frameworks)
+
+### Cloud development
+
+- [IaaS, PaaS and SaaS](https://github.com/themarkmarrone/computer-science/wiki/IaaS-PaaS-SaaS)
