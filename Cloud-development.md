@@ -1,4 +1,17 @@
-# Cloud Development
+# Cloud 
+
+## Cloud Computing
+
+Cloud computing is a general term for anything that involves delivering hosted
+services over the Internet.
+
+“Cloud computing is the use of computing resources (hardware and software)
+that are delivered as a service over a network (typically the Internet). The name
+comes from the common use of a cloud-shaped symbol as an abstraction for the
+complex infrastructure it contains in system diagrams. Cloud computing
+entrusts remote services with a user's data, software and computation.”
+
+## Cloud Development
 
 In a traditional software development approach, software is developed and tested on a computer and then run on either physical servers or a private or cloud as a production or ‘live’ environment. In cloud development, the software is developed, tested and run within a cloud environment.
 
