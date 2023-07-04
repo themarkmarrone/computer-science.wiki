@@ -65,4 +65,5 @@
 
 ### Architecture
 - [What is Software Architecture?](https://github.com/themarkmarrone/computer-science/wiki/Software-architecture)
+- [NFRs](https://github.com/themarkmarrone/computer-science/wiki/NFR)
 - [SOLID](https://github.com/themarkmarrone/computer-science/wiki/SOLID)
