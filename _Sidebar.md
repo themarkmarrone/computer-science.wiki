@@ -65,3 +65,4 @@
 
 ### Architecture
 - [What is Software Architecture?](https://github.com/themarkmarrone/computer-science/wiki/Software-architecture)
+- [SOLID](https://github.com/themarkmarrone/computer-science/wiki/SOLID)
