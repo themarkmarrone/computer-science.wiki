@@ -5,6 +5,21 @@ Cloud computing is a general term for anything that involves delivering hosted s
 
 “Cloud computing is the use of computing resources (hardware and software) that are delivered as a service over a network (typically the Internet). The name comes from the common use of a cloud-shaped symbol as an abstraction for the complex infrastructure it contains in system diagrams. Cloud computing entrusts remote services with a user's data, software and computation.”
 
+### Pros
+
+- ***Scalability and flexibility***. Cloud computing gives your business more flexibility. You can quickly scale resources and storage up to meet business demands without having to invest in physical infrastructure. Companies don’t need to pay for or build the infrastructure needed to support their highest load levels. Likewise, they can quickly scale down if resources aren’t being used.  
+- ***Cost savings***. Whatever cloud service model you choose, you only pay for the resources you actually use. This helps you avoid overbuilding and overprovisioning your data center and gives your IT teams back valuable time to focus on more strategic work. 
+- ***Better collaboration***. Cloud storage enables you to make data available anywhere you are, anytime you need it. Instead of being tied to a location or specific device, people can access data from anywhere in the world from any device—as long as they have an internet connection.
+- ***Disaster Recovery***. Cloud-based services provide quick data recovery for all kinds of emergency scenarios, from natural disasters to power outages.
+- ***Loss Prevention***. With a cloud-based server, all the information you've uploaded to the cloud remains safe and easily accessible from any computer with an internet connection, even if the computer you regularly use isn't working.
+
+### Cons
+- ***risk of vendor lock-in***. Vendor lock-in is the biggest disadvantage of cloud computing. Organizations may face problems when transferring their services from one vendor to another. As different vendors provide different platforms, that can cause difficulty moving from one cloud to another.
+- less control over underlying cloud infrastructure
+- concerns about security risks like data privacy and online threats
+- integration complexity with existing systems 
+- unforeseen costs and unexpected expenses
+
 ## On-Premise Software
 
 "On-Premise" refers to private data centers that companies house in their own facilities and maintain themselves. On-prem infrastructure can be used to run private clouds, in which compute resources are virtualized in much the same way as those of public clouds (however, private clouds can also be run on leased third-party hardware).
@@ -40,3 +55,6 @@ Cloud computing is a general term for anything that involves delivering hosted s
 **On Premises**: Many companies these days operate under some form of [regulatory control](https://www.cleo.com/blog/california-consumer-privacy-act), regardless of the industry. Perhaps the most common one is the Health Insurance Portability and Accountability Act (HIPAA) for private health information, but there are many others, including the Family Educational Rights and Privacy Act (FERPA), which contains detailed student records, and other government and industry regulations. For companies that are subject to such regulations, it is imperative that they remain compliant and know where their data is at all times.
 
 **Cloud**: Enterprises that do choose a cloud computing model must do their due diligence and ensure that their third-party provider is up to code and in fact compliant with all of the different regulatory mandates within their industry. Sensitive data must be secured, and customers, partners, and employees must have their privacy ensured.
+
+## _Links_
+- [Advantages of cloud](https://cloud.google.com/learn/advantages-of-cloud-computing)
