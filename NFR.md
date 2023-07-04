@@ -17,5 +17,36 @@
 9. **Localization**. Specifies how a system will adapt to the user’s location. I.e., how will the system detect and display different languages/currencies?
 10. **Regulatory**. Ensures the system is legally compliant. I.e., how does this system comply with ISO27001?
 
+## Functional vs Non Functional Requirements
+
+Parameters | Functional Requirement | Non-Functional Requirement
+-- | -- | --
+What is it? | Verb | Attributes
+Requirement | It is mandatory | It is non-mandatory
+Capturing type | It is captured in use case. | It is captured as a quality attribute.
+End-result | Product feature | Product properties
+Capturing | Easy to capture | Hard to capture
+Objective | Helps you verify the functionality of the software. | Helps you to verify the performance of the software.
+Area of focus | Focus on user requirement | Concentrates on the user’s expectation.
+Documentation | Describe what the product does | Describes how the product works
+Type of Testing | Functional Testing like System, Integration, End to End, API testing, etc. | Non-Functional Testing like Performance, Stress, Usability, Security testing, etc.
+Test Execution | Test Execution is done before non-functional testing. | After the functional testing
+Product Info | Product Features | Product Properties
+
+## Advantages of Non-Functional Requirement
+
+- The nonfunctional requirements ensure the software system follow legal and compliance rules.
+- They ensure the reliability, availability, and performance of the software system
+- They ensure good user experience and ease of operating the software.
+- They help in formulating security policy of the software system.
+
+## Disadvantages of Non-functional requirement
+
+- None functional requirement may affect the various high-level software subsystem
+- They require special consideration during the software architecture/high-level design phase which increases costs.
+- Their implementation does not usually map to the specific software sub-system,
+- It is tough to modify non-functional once you pass the architecture phase.
+
 ## _Links_
 - [Non-functional requirements](https://www.altexsoft.com/blog/non-functional-requirements/)
+- [non-functional requirement example](https://www.guru99.com/non-functional-requirement-type-example.html)
