@@ -18,7 +18,7 @@
    - [Composite](#Composite)
 - [Behavioral Design Patterns](#Behavioral-Design-Patterns)
    - [Strategy](#Strategy)
-   - [Template method](#Template method)
+   - [Template method](#Template-method)
    - [State](#State)
    - [Iterator](#Iterator)
    - [Visitor](#Visitor)
