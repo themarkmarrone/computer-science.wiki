@@ -60,10 +60,18 @@
 - [Top Cloud Service Providers](https://github.com/themarkmarrone/computer-science/wiki/Cloud-providers)
 
 ### JavaScript
+
 - [ECMAScript 2015 features](https://github.com/themarkmarrone/computer-science/wiki/ES2015)
 - [ECMAScript 2016+ features](https://github.com/themarkmarrone/computer-science/wiki/ES2016)
 
 ### Architecture
+
 - [What is Software Architecture?](https://github.com/themarkmarrone/computer-science/wiki/Software-architecture)
 - [NFRs](https://github.com/themarkmarrone/computer-science/wiki/NFR)
 - [SOLID](https://github.com/themarkmarrone/computer-science/wiki/SOLID)
+
+### Patterns
+
+- [Design patterns (by the Gang of Four)](https://github.com/themarkmarrone/computer-science/wiki/GoF-Design-Patterns)
+- [MV*](https://github.com/themarkmarrone/computer-science/wiki/MV*)
+- [Flux/Redux](https://github.com/themarkmarrone/computer-science/wiki/Flux-and-Redux)
