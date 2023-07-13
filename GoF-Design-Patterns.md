@@ -1039,7 +1039,7 @@ class Forest is
 
 ### Composite
 
-Just love this one. Composite lets you compose objects into tree structures and then work with these structures as if they were individual objects.
+Composite lets you compose objects into tree structures and then work with these structures as if they were individual objects.
 
 <details>
 <summary>Pseudo code</summary>
