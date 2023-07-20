@@ -75,3 +75,16 @@
 - [Design patterns (by the Gang of Four)](https://github.com/themarkmarrone/computer-science/wiki/GoF-Design-Patterns)
 - [MV*](https://github.com/themarkmarrone/computer-science/wiki/MV*)
 - [Flux/Redux](https://github.com/themarkmarrone/computer-science/wiki/Flux-and-Redux)
+
+### Code quality
+
+- [Code quality](https://github.com/themarkmarrone/computer-science/wiki/Code-quality)
+- [Quality ladder](https://github.com/themarkmarrone/computer-science/wiki/Quality-Ladder)
+- [Technical debt](https://github.com/themarkmarrone/computer-science/wiki/Technical-debt)
+- [Common types of testing](https://github.com/themarkmarrone/computer-science/wiki/Types-of-testing)
+- [Testing pyramid](https://github.com/themarkmarrone/computer-science/wiki/Testing-Pyramid)
+- [F.I.R.S.T.](https://github.com/themarkmarrone/computer-science/wiki/FIRST)
+- [Test coverage](https://github.com/themarkmarrone/computer-science/wiki/Test-coverage)
+- [TDD vs BDD](https://github.com/themarkmarrone/computer-science/wiki/TDD-vs-BDD)
+- [Snapshot testing](https://github.com/themarkmarrone/computer-science/wiki/Snapshot-testing)
+- [Code smells](https://github.com/themarkmarrone/computer-science/wiki/Code-smells)
