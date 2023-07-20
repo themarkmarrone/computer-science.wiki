@@ -17,4 +17,4 @@ Both remediation and development costs are represented in time [hours]. Generall
 ![techDebtQuadrant](https://github.com/themarkmarrone/computer-science/assets/18613713/124bd680-e648-4d59-9c11-31c97f999320)
 
 ## _Links_
-- [TechnicalDebtQuadrant](https://www.martinfowler.com/bliki/TechnicalDebtQuadrant.html)
+- [Technical Debt Quadrant](https://www.martinfowler.com/bliki/TechnicalDebtQuadrant.html)
