@@ -45,3 +45,4 @@ An example is demonstrated in the picture. We can assure performance, linters, v
 
 ## _Links_
 - [What Is Code Quality? And How to Improve Code Quality](https://www.perforce.com/blog/sca/what-code-quality-and-how-improve-code-quality)
+- [Best Practices to Ensure Better Code Quality of Your Software](https://mobisoftinfotech.com/resources/blog/best-practices-to-improve-code-quality)
