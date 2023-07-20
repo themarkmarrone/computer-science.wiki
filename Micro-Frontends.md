@@ -90,5 +90,5 @@ The obvious peculiarity is an integration testing of the various micro-frontends
 
 Use unit tests to cover low-level business logic and rendering logic, and functional/end-to-end tests just to validate that the page is assembled correctly.
 
-Links
+## _Links_
 - [Micro Frontends Fowler Article](https://martinfowler.com/articles/micro-frontends.html)
