@@ -8,6 +8,7 @@ It's better to keep the ratio of kinds of tests as described on the left approac
 
 
 <img src="https://user-images.githubusercontent.com/18613713/254830044-c0dce3f7-5142-45af-9d99-eb2711520ba3.png" alt="testing-honeycomp" width="400">
+
 The Testing Honeycomb pattern is another idea of how to organize the tests on your project.
 
 ## _Links_
