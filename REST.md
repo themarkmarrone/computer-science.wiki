@@ -1,15 +1,17 @@
 # REST (REpresentational State Transfer)
 
-- [REST (REpresentational State Transfer)](#rest-representational-state-transfer)
-  - [Key principles of REST:](#key-principles-of-rest)
-    - [Client — server separation](#client--server-separation)
-    - [Stateless](#stateless)
-    - [Uniform interface](#uniform-interface)
-    - [Layered system](#layered-system)
-    - [Cacheable](#cacheable)
-    - [Code-on-demand](#code-on-demand)
-  - [Richardson Maturity Model](#richardson-maturity-model)
-  - [CRUD](#crud)
+
+- [Key principles of REST:](#key-principles-of-rest)
+  - [Client — server separation](#client--server-separation)
+  - [Stateless](#stateless)
+  - [Uniform interface](#uniform-interface)
+  - [Layered system](#layered-system)
+  - [Cacheable](#cacheable)
+  - [Code-on-demand](#code-on-demand)
+- [Richardson Maturity Model](#richardson-maturity-model)
+- [CRUD](#crud)
+- [Contract First](#contract-first)
+- [Code First](#code-first)
 
 REST is a software architectural style that defines constraints for organizing web systems.
 
@@ -72,15 +74,15 @@ The Richardson Maturity Model is a model for classifying HTTP-based web services
 
  - ***Level 0 - The Swamp of POX***
 The starting point for the model is using HTTP as a transport system for remote interactions, but without using any of the mechanisms of the web. Essentially what you are doing here is using HTTP as a tunneling mechanism for your own remote interaction mechanism, usually based on Remote Procedure Invocation.
-One URL, one method. This is the level that most SOAP services fall into.
+**One URL, one method**. This is the level that most SOAP services fall into.
 
 - ***Level 1 - Resources***
 The first step towards the Glory of Rest in the RMM is to introduce resources. So now rather than making all our requests to a singular service endpoint, we now start talking to individual resources. At Level 1, the API starts to focus on identifying resources using URIs. Each resource is accessed through a unique URI, and different operations are performed on the resources using standard HTTP methods (GET, POST, PUT, DELETE). However, the API does not utilize the full potential of HTTP and still relies heavily on RPC-style calls.
-Many URLs, one method.
+**Many URLs, one method**.
 
 - ***Level 2 - HTTP Verbs***
 Level 2 represents a more advanced level of RESTfulness. The API leverages the full range of HTTP methods to perform operations on resources. It uses GET for retrieving resource representations, POST for creating resources, PUT for updating resources, and DELETE for deleting resources. The API design aligns more closely with the principles of REST and the semantics of HTTP.
-Multiple URLs, multiple methods (HTTP Verbs, HTTP semantic methods)
+**Multiple URLs, multiple methods** (HTTP Verbs, HTTP semantic methods)
 
 - ***Level 3 - Hypermedia Controls***
 Level 3 is the most advanced level of RESTfulness. It is also the most rarely achieved. At this level, the API is truly hypertext-driven. The API includes hypermedia in its responses, which enables clients to dynamically navigate to the appropriate resource by traversing the hypermedia links. The API design is truly aligned with the principles of REST and the semantics of HTTP.
@@ -90,11 +92,46 @@ All from level 2, plus an ability API of self-documenting (GET requests can retu
 
 CRUD is an acronym for Create, Read, Update, and Delete. It is a set of operations we get servers to execute (POST, GET, PUT, DELETE). These operations are the standard set of operations we perform on data.
 
-Idempotent HTTP methods
-OPTIONS, GET, HEAD, PUT, DELETE
+### Idempotent HTTP methods
+**OPTIONS**, **GET**, **HEAD**, **PUT**, **DELETE**
 Idempotent HTTP methods could be repeated if request failed.
 
-Safe HTTP methods
-OPTIONS, GET, HEAD
+### Safe HTTP methods
+**OPTIONS**, **GET**, **HEAD**
 
 Safe HTTP methods could be cashed (by browser, proxy, gateway server). 
+
+## Ways of creating front-end and back-end:
+
+- Contract First
+- Code First
+
+## Contract First
+
+### Pros
+
+- parallel work
+- possible code generation (stubs, mocks)
+- higher level of abstraction, less implementation-specific details
+- better design and easier code reusing
+
+### Cons
+
+- more effort on start
+- extra costs to maintaining and updating a contract
+
+## Code First
+
+### Pros
+
+- easy to get a contract with generation from code
+- auto-sync between contract and code with contract generation
+
+### Cons
+
+- no parallel work
+- more chaotic contract
+- higher coupling with implementation details (programming language, platform)
+
+## _Links_
+- [А ваша служба является RESTful? Все что необходимо/обязательно знать про веб службы и REST](https://habr.com/ru/post/319984/)
