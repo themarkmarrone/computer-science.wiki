@@ -4,11 +4,11 @@ Former SSL protocol. Is a result of standardizing the proprietary SSL protocol b
 
 Provides:
 
-- Encryption
+- ***Encryption***:
 A mechanism to obfuscate what is sent from one host to another.
-- Authentication
+- ***Authentication***:
 A mechanism to verify the validity of provided identification material.
-- Integrity
+- ***Integrity***:
 A mechanism to detect message tampering and forgery.
 
 <img src="https://user-images.githubusercontent.com/18613713/247194553-180e0f40-8d69-4180-a6c5-cdcde52f0e59.svg" alt="tls-handshake" width="600">
