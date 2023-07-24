@@ -2,7 +2,25 @@
 
 ## OpenAPI
 
-The OpenAPI Specification is a standard format to define structure and syntax REST APIs. OpenAPI documents are both machine and human-readable, which enables anyone to easily determine how each API works. Engineers building APIs can use APIs to plan and design servers, generate code and implement contract testing. Former Swagger specification.
+OpenAPI, formerly known as the Swagger Specification, is an open standard for defining and documenting RESTful APIs. It provides a machine-readable format (in YAML or JSON) that describes the structure, endpoints, parameters, request/response formats, and other details of the API.
+
+OpenAPI allows developers to create a comprehensive and standardized documentation for their APIs, making it easier for developers and users to understand and interact with the API. Some key features of OpenAPI include:
+
+- ***API Structure***: OpenAPI defines the overall structure of the API, including the base URL, available endpoints, and their corresponding HTTP methods (GET, POST, PUT, DELETE, etc.).
+
+- ***Request/Response Formats***: OpenAPI allows you to specify the expected data formats for request payloads and response bodies, including content types (e.g., JSON, XML) and schema definitions.
+
+- ***Parameters***: You can define the parameters that can be passed in the API requests, such as query parameters, path parameters, request headers, and request bodies. OpenAPI provides a way to specify parameter types, data formats, and validation rules.
+
+- ***Error Handling***: OpenAPI allows you to define the possible error responses and their corresponding HTTP status codes, error messages, and error structures. This helps in standardizing error handling across the API.
+
+- ***Authentication and Security***: OpenAPI supports the documentation of authentication methods and security requirements for accessing the API. It can specify authentication schemes, such as API keys, OAuth, or JWT, and provide guidelines for securing API endpoints.
+
+- ***Interactive Documentation***: OpenAPI specifications can be used to generate interactive API documentation, such as Swagger UI. This documentation allows developers and users to explore and test the API endpoints, view sample requests and responses, and understand the API behavior.
+
+OpenAPI promotes consistency, reusability, and interoperability by providing a common language for describing APIs. It helps developers, clients, and third-party integrators to better understand the API structure, available endpoints, expected inputs/outputs, and overall functionality.
+
+Many tools and frameworks support OpenAPI, allowing automatic generation of API documentation, client SDKs, and server stubs based on the specification. This makes it easier to create and maintain well-documented and easily consumable APIs.
 
 ### Pros
 
@@ -23,7 +41,11 @@ There are three primary areas in every OpenAPI document:
 
 ## Swagger
 
-Set of tools for work with OpenAPI.
+Swagger is an open-source software framework that allows developers to design, build, document, and consume RESTful APIs. It provides a set of tools and specifications for work with OpenAPI that help streamline the API development process and enable interoperability between different systems.
+
+By using Swagger, developers can design and document their APIs in a standardized and consistent manner. It enhances collaboration between frontend and backend developers, enables automated API documentation, and simplifies the process of generating client code for consuming APIs.
+
+Swagger has become a popular choice for API development and documentation due to its ease of use, extensive tooling support, and widespread adoption in the developer community. It helps improve the development workflow and promotes the adoption of best practices for building well-documented and interoperable RESTful APIs.
 
 ### Tools
 
