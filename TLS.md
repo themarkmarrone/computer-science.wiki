@@ -20,3 +20,6 @@ A mechanism to detect message tampering and forgery.
 - To generate the session keys used for the secure connection, the client either:
   - encrypts a random number (PreMasterSecret) with the server's public key and sends the result to the server (which only the server should be able to decrypt with its private key); both parties then use the random number to generate a unique session key for subsequent encryption and decryption of data during the session
   - uses Diffie–Hellman key exchange to securely generate a random and unique session key for encryption and decryption that has the additional property of the forward secrecy: if the server's private key is disclosed in the future, it cannot be used to decrypt the current session, even if the session is intercepted and recorded by a third party.
+
+## _Links_
+- [TLS](https://hpbn.co/transport-layer-security-tls/)
