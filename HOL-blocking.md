@@ -1,6 +1,6 @@
 # Head-of-line blocking (HOL blocking)
 
-Head-of-line blocking (HOL blocking) is a phenomenon that can occur in network communication protocols, particularly those based on TCP (Transmission Control Protocol). It refers to a situation where the delivery of subsequent packets is delayed because a packet, known as the head-of-line packet, is blocked or delayed in transmission.
+Head-of-line blocking (HOL blocking) is a phenomenon that can occur in network communication protocols, particularly those based on [TCP (Transmission Control Protocol)](https://github.com/themarkmarrone/computer-science/wiki/TCP-IP). It refers to a situation where the delivery of subsequent packets is delayed because a packet, known as the head-of-line packet, is blocked or delayed in transmission.
 
 In TCP, data is divided into packets for transmission over the network. These packets are sent in a sequential order and must be received in the same order by the receiving end to ensure the integrity of the transmitted data. When a packet is delayed or lost, the subsequent packets that depend on it cannot be delivered until the delayed or lost packet is received or retransmitted.
 
