@@ -44,3 +44,6 @@ It is a process of executing a procedure in a different address space as if it w
 - **result** - The data returned by the invoked method. This element is formatted as a JSON-stat object. If an error occurred while invoking the method, this member must not exist.
 - **error** - An error object if there was an error invoking the method, otherwise this member must not exist. The object must contain members code (integer) and message (string). An optional data member can contain further server-specific data. There are pre-defined error codes that follow those defined for XML-RPC.
 - **id** - The id of the request it is responding to.
+
+## _Links_
+[gRPC](https://www.wallarm.com/what/the-concept-of-grpc)
