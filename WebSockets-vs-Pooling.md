@@ -25,13 +25,13 @@ As in regular polling, rather than having to repeat this process multiple times 
 
 ### A flow for Long polling will look as follows
 
-A client initiates an XHR/AJAX request, requesting some data from a server.
-The server does not immediately respond with request information but waits until there is new information available.
-When there is new information available, the server responds with new information.
-The client receives the new information and immediately sends another request to the server restarting the process.
+1. A client initiates an XHR/AJAX request, requesting some data from a server.
+2. The server does not immediately respond with request information but waits until there is new information available.
+3. When there is new information available, the server responds with new information.
+4. The client receives the new information and immediately sends another request to the server restarting the process.
 
 ### Some challenges in long polling
 
-Message ordering and delivery guarantees. Message ordering cannot be guaranteed if the same client opens multiple connections to the server. If the client was not able to receive the message then there will be possible message loss.
-Performance and scaling
-Device support and fallbacks
+- Message ordering and delivery guarantees. Message ordering cannot be guaranteed if the same client opens multiple connections to the server. If the client was not able to receive the message then there will be possible message loss.
+- Performance and scaling
+- Device support and fallbacks
