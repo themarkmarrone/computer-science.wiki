@@ -15,8 +15,9 @@ The WebSocket protocol enables interaction between a client and a web server wit
 
 In Ajax polling, a client makes XHR(XMLHttpRequest)/Ajax requests to the server repeatedly at some regular interval to check for new data. A flow for Ajax polling will as follow.
 
-A client initiates requests at small regular intervals (e.g 0.5 Seconds)
-The server prepares the response and sends it back to the client just like normal HTTP requests.
+1. A client initiates requests at small regular intervals (e.g 0.5 Seconds)
+2. The server prepares the response and sends it back to the client just like normal HTTP requests.
+
 Making repeated requests to the server wastes resources as each new incoming connection must be established, the HTTP headers must be passed, a query for new data must be performed, and a response (usually with no new data to offer) must be generated and delivered. The connection must be closed and any resources cleaned up.
 
 ## Long Polling
