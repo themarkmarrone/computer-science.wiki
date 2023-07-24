@@ -6,10 +6,28 @@
 
 ### Programming Paradigms
 
+- [OOP](https://github.com/themarkmarrone/computer-science/wiki/OOP)
+- [Diamond problem](https://github.com/themarkmarrone/computer-science/wiki/Diamond-problem)
+- [Functional programming](https://github.com/themarkmarrone/computer-science/wiki/FP)
+- [Reactive Programming](https://github.com/themarkmarrone/computer-science/wiki/RP)
+
 ### Communication Protocols
 
+- [OSI Model](https://github.com/themarkmarrone/computer-science/wiki/OSI-Model)
+- [TCP/IP](https://github.com/themarkmarrone/computer-science/wiki/TCP-IP)
+- [TCP vs UDP](https://github.com/themarkmarrone/computer-science/wiki/TCP-vs-UDP)
+- [HTTP/HTTPS](https://github.com/themarkmarrone/computer-science/wiki/HTTP)
+- [REST](https://github.com/themarkmarrone/computer-science/wiki/REST)
 - [ARP](https://github.com/themarkmarrone/computer-science/wiki/ARP)
+- [SOAP](https://github.com/themarkmarrone/computer-science/wiki/SOAP)
+- [FTP](https://github.com/themarkmarrone/computer-science/wiki/FTP)
+- [SMTP](https://github.com/themarkmarrone/computer-science/wiki/SMTP)
 - [TLS](https://github.com/themarkmarrone/computer-science/wiki/TLS)
+- [WebSockets vs Pooling](https://github.com/themarkmarrone/computer-science/wiki/WebSockets-vs-Pooling)
+- [API Documentation(Swagger, Open API, Postman)](https://github.com/themarkmarrone/computer-science/wiki/API-Documentation)
+- [RPC, JSON-RPC, gRPC (protobuf)](https://github.com/themarkmarrone/computer-science/wiki/RPC)
+- [GraphQL](https://github.com/themarkmarrone/computer-science/wiki/GraphQL)
+- [HOL blocking](https://github.com/themarkmarrone/computer-science/wiki/HOL-blocking)
 
 ### Security Basics
 
@@ -75,6 +93,7 @@
 - [Design patterns (by the Gang of Four)](https://github.com/themarkmarrone/computer-science/wiki/GoF-Design-Patterns)
 - [MV*](https://github.com/themarkmarrone/computer-science/wiki/MV*)
 - [Flux/Redux](https://github.com/themarkmarrone/computer-science/wiki/Flux-and-Redux)
+- [Pub Sub vs Observer](https://github.com/themarkmarrone/computer-science/wiki/Pub-Sub)
 
 ### Code quality
 
@@ -88,3 +107,10 @@
 - [TDD vs BDD](https://github.com/themarkmarrone/computer-science/wiki/TDD-vs-BDD)
 - [Snapshot testing](https://github.com/themarkmarrone/computer-science/wiki/Snapshot-testing)
 - [Code smells](https://github.com/themarkmarrone/computer-science/wiki/Code-smells)
+
+### CI/CD, GIT
+
+- [CI/CD](https://github.com/themarkmarrone/computer-science/wiki/CI-CD)
+- [Branching strategies](https://github.com/themarkmarrone/computer-science/wiki/Branching-strategies)
+- [Release strategies](https://github.com/themarkmarrone/computer-science/wiki/Release-strategies)
+- [Git](https://github.com/themarkmarrone/computer-science/wiki/Git)
