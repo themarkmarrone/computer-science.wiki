@@ -82,4 +82,4 @@ Sometimes it's hard to read multiply nested functions in a composition, so it's 
 A useful method for function composition in JavaScript is `reduceRight`.
 
 ## _Links_
--[mostly-adequate-guide](https://mostly-adequate.gitbook.io/mostly-adequate-guide/)
+- [mostly-adequate-guide](https://mostly-adequate.gitbook.io/mostly-adequate-guide/)
