@@ -33,3 +33,8 @@ Continuous deployment goes one step further than continuous delivery. With this 
 - Feature flags become an inherent part of the process of releasing significant changes to make sure you can coordinate with other departments (Support, Marketing, PR...).
 
 <img src="https://user-images.githubusercontent.com/18613713/255912957-8d0028a4-33e3-4349-8648-1e90fd391429.png" alt="ci-cd" width="700">
+
+## _Links_
+
+- [continuous-integration-vs-delivery-vs-deployment](https://www.atlassian.com/continuous-delivery/principles/continuous-integration-vs-delivery-vs-deployment)
+- [ci-cd-guide](https://www.jetbrains.com/teamcity/ci-cd-guide/)
