@@ -32,3 +32,4 @@ It's combined blue-green and phased (rolling) deployments. We deploy the new app
 
 ## _Links_
 - [Intro to deployment strategies: blue-green, canary, and more](https://dev.to/mostlyjason/intro-to-deployment-strategies-blue-green-canary-and-more-3a3)
+- [deployment-strategies](https://www.harness.io/blog/blue-green-canary-deployment-strategies)
