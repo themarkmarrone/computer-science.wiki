@@ -18,11 +18,9 @@ Documenting of the stage 1.
 
 SRS (Software Requirement Specification) document which consists of all the product requirements to be designed and developed during the project life cycle.
 
-This DDS is reviewed by all the important stakeholders to select the best design.
-
 ### 3. Designing the Product Architecture
 
-Based on the requirements specified in SRS, usually more than one design approach for the product architecture is proposed and documented in a DDS - Design Document Specification.
+Based on the requirements specified in SRS, usually more than one design approach for the product architecture is proposed and documented in a DDS - Design Document Specification. This DDS is reviewed by all the important stakeholders to select the best design.
 
 ### 4. Building or Developing the Product
 
