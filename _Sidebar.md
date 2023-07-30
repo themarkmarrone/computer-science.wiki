@@ -114,3 +114,13 @@
 - [Branching strategies](https://github.com/themarkmarrone/computer-science/wiki/Branching-strategies)
 - [Release strategies](https://github.com/themarkmarrone/computer-science/wiki/Release-strategies)
 - [Git](https://github.com/themarkmarrone/computer-science/wiki/Git)
+
+### SDLC Methodologies
+
+- [SDLC](https://github.com/themarkmarrone/computer-science/wiki/SDLC)
+- [Agile Manifesto](https://github.com/themarkmarrone/computer-science/wiki/Agile-Manifesto)
+- [Waterfall](https://github.com/themarkmarrone/computer-science/wiki/Waterfall)
+- [SCRUM](https://github.com/themarkmarrone/computer-science/wiki/SCRUM)
+- [Kanban](https://github.com/themarkmarrone/computer-science/wiki/Kanban)
+- [Extreme Programming](https://github.com/themarkmarrone/computer-science/wiki/Extreme-Programming)
+- [DoD and DoR](https://github.com/themarkmarrone/computer-science/wiki/DoD-and-DoR)
