@@ -1,5 +1,7 @@
 # Scrum
 
+<img src="https://user-images.githubusercontent.com/18613713/257059224-174ba5ac-2c17-4cae-ba63-eb39d2432a96.png" alt="scrum" width="600">
+
 Scrum is a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems.
 
 In a nutshell, Scrum requires a **Scrum Master** to foster an environment where:
@@ -72,5 +74,15 @@ The Scrum Master serves the Scrum Team.
 - Sprint Backlog (Commitment: Sprint Goal)
 - Increment (Commitment: Definition of Done)
 
+## Scrum of Scrums
+
+Also known as a “Meta Scrum”. Scrum of Scrums is a [scaled agile](https://www.atlassian.com/agile/agile-at-scale) technique that offers a way to connect multiple teams who need to work together to deliver complex solutions.
+
+Has some new roles: 
+
+- Chief Product Owner. Responsible for overseeing the product owner team and helping to guide the overarching product vision
+- [Scrum of Scrum Master](https://www.atlassian.com/agile/scrum/scrum-master). Should focus on progress and impediment backlogs visible to other teams, facilitating prioritization or removal of impediments and continuously improving the effectiveness of the Scrum of Scrums. 
+
 ## _Links_
 - [The 2020 Scrum Guide](https://scrumguides.org/scrum-guide.html)
+- [Scrum of scrums](https://www.atlassian.com/agile/scrum/scrum-of-scrums)
