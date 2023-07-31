@@ -68,6 +68,20 @@ The Scrum Master serves the Scrum Team.
 - Sprint Review (collecting and analyzing sprint results, preplanning)
 - Sprint Retrospective
 
+## Scrum Metrics
+
+- **Measuring Deliverables**. Can help measure the work done by scrum teams and value delivered to customers.
+   - **Sprint Goal Success**
+   - **Escaped Defects and Defect Density**. Escaped defects is a crucial metric that shows how many bugs were experienced by users in production.
+   - **Team Velocity**. Velocity measures how many user stories were completed by the team, on average, in previous sprints. It assists in estimating how much work the team is able to accomplish in future sprints. A key metric
+   - **Sprint Burndown**. The sprint burndown chart is the classic representation of progress within a sprint. It shows the number of hours remaining to complete the stories planned for the current sprint, for each day during the sprint.
+
+- **Measuring Effectiveness**. Can help assess the effectiveness of scrum teams in meeting business goals.
+   - **Time to Market**. Time to market is the time a project takes to start providing value to customers, or the time it takes to start generating revenue. 
+   - **ROI**. Return on Investment (ROI) for a scrum project calculates the total revenue generated from a product vs. the cost of the sprints required to develop it.
+   - **Capital Redeployment**
+   - **Customer Satisfaction**
+
 ## Scrum Artifacts
 
 - Product Backlog (Commitment: Product Goal)
