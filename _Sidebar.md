@@ -119,8 +119,11 @@
 
 - [SDLC](https://github.com/themarkmarrone/computer-science/wiki/SDLC)
 - [Agile Manifesto](https://github.com/themarkmarrone/computer-science/wiki/Agile-Manifesto)
+- [Lean](https://github.com/themarkmarrone/computer-science/wiki/Lean)
 - [Waterfall](https://github.com/themarkmarrone/computer-science/wiki/Waterfall)
+- [RUP](https://github.com/themarkmarrone/computer-science/wiki/RUP)
 - [SCRUM](https://github.com/themarkmarrone/computer-science/wiki/SCRUM)
 - [Kanban](https://github.com/themarkmarrone/computer-science/wiki/Kanban)
 - [Extreme Programming](https://github.com/themarkmarrone/computer-science/wiki/Extreme-Programming)
 - [DoD and DoR](https://github.com/themarkmarrone/computer-science/wiki/DoD-and-DoR)
+- [Prioritization technoques](https://github.com/themarkmarrone/computer-science/wiki/prioritization)
