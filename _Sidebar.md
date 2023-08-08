@@ -126,4 +126,11 @@
 - [Kanban](https://github.com/themarkmarrone/computer-science/wiki/Kanban)
 - [Extreme Programming](https://github.com/themarkmarrone/computer-science/wiki/Extreme-Programming)
 - [DoD and DoR](https://github.com/themarkmarrone/computer-science/wiki/DoD-and-DoR)
-- [Prioritization technoques](https://github.com/themarkmarrone/computer-science/wiki/prioritization)
+- [Prioritization techniques](https://github.com/themarkmarrone/computer-science/wiki/prioritization)
+
+### Estimations
+
+- [Estimation units](https://github.com/themarkmarrone/computer-science/wiki/Estimation-units)
+- [Estimations techniques](https://github.com/themarkmarrone/computer-science/wiki/Estimations-techniques)
+- [Pre-sales estimation](https://github.com/themarkmarrone/computer-science/wiki/Pre-sales-estimation)
+- [Unclear requirements](https://github.com/themarkmarrone/computer-science/wiki/Unclear-requirements)
