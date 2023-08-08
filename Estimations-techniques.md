@@ -91,3 +91,4 @@ To avoid this compare currently estimated task with more than one previously est
 
 - [How to Estimate Projects: Top 5 Project Estimation Techniques for Small Businesses](https://www.freshbooks.com/hub/estimates/estimate-projects)
 - [Agile estimation techniques](https://www.pmi.org/learning/library/agile-project-estimation-techniques-6110)
+- [how-to-prevent-estimate-inflation](https://www.mountaingoatsoftware.com/blog/how-to-prevent-estimate-inflation)
