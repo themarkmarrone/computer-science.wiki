@@ -26,7 +26,27 @@ Parametric estimation is a project management estimation technique that bases a 
 
 Advantages: It’s the most accurate ballparking technique. Disadvantages: It may be hard to find data to manipulate for digital projects.
 
-### Three Point Estimation
+The use of parameters, multiplied by the number of hours. For parametric estimating to be usable, enough history has to be available to be used as a basis of comparison. With this type of estimating, the business analyst has done enough work to determine which parameters can be used and how many there will be. For example, the business analyst has determined that there will be ten use cases developed. The business analyst also has history that indicates for each use case the total hours that will be spent, in this case will be 20 hours. Using this technique, the business analyst can multiply 10 x 20 to get a total, or 200 hours.
+
+A number of well-defined methods for parametric estimation exist for software development, such as Function Point Counting, Use Case Points and Story Points.
+
+### Rolling Wave
+
+This is a technique involving refinement of estimates. Estimate the details for activities in the current iteration or increment and provide an analogous estimate for the entire scope of work. As the end of the iteration approaches, estimates for the next iteration can be made and the initial estimate for all activities is refined.
+
+### Historic Analysis
+
+Uses history as a basis for estimating. It is similar to analogous estimation, but is used not only for the top-down estimate, but for the detailed tasks as well. Historic estimates require prior project records, whether maintained formally in a project repository or informally in individual project documentation.
+
+### Expert Judgment
+
+Estimating relies on the expertise of those who have performed the work in the past. These experts can be internal or external to the project team or to the organization.
+
+### Delphi Estimation
+
+This technique uses a combination of expert judgment and history. There are several variations on this process, but they all include individual estimates, sharing the estimates with experts, and having several rounds until consensus is reached. An average of the three estimates is used. Sometimes the average is weighted by taking the optimistic, pessimistic and four times the most likely, dividing by six to get the average.
+
+### Three Point Estimation(PERT)
 
 This method involves taking an average of three scenarios: best case scenario, worst case scenario and most likely scenario.
 
