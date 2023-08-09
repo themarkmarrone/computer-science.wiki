@@ -50,8 +50,16 @@ This technique uses a combination of expert judgment and history. There are seve
 
 This method involves taking an average of three scenarios: best case scenario, worst case scenario and most likely scenario.
 
+Triangular distribution:
+
 ```
 (Best + Worst + Most Likely Estimates) / 3 = Expected Estimate
+```
+
+Beta (or PERT):
+
+```
+(Best + Worst + 4 * Most Likely Estimates) / 6 = Expected Estimate
 ```
 
 Advantages: Delivers a more accurate estimate. Disadvantages: Takes more time and is a more complicated technique to learn.
