@@ -6,6 +6,10 @@ We should estimate 3 important things:
 2. **Resources**. We have to understand the team structure and create the resource plan.
 3. **Schedule**. After the first two steps, we create an elementary schedule. After adding Risks, we get the final schedule.
 
+## Current Flow of the Estimation Process
+
+<img width="900" alt="Pre-sales_estimation_flow" src="https://github.com/themarkmarrone/computer-science/assets/18613713/e068e8b7-2a19-45a3-acaa-7717c540319c">
+
 ## Check-lists
 
 ### High-level sales checklist for project estimation verification
