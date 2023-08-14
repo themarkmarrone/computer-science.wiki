@@ -18,8 +18,7 @@ Delegation is aimed at reducing the workload of managers so they can focus on im
 4. Delegating a Task, and Then Not Monitoring It
 5. Expecting Perfection
 6. Not Sharing The Rewards and Credit
-7. Not Knowing What to Delegate
-  Here’s a checklist to help you decide what can be delegated:
+7. Not Knowing What to Delegate. Here’s a checklist to help you decide what can be delegated:
    - A low priority task, which is something that doesn’t come under your core focus area
    - Less important tasks that eat away at your time and/or energy
    - Laying the groundwork such as collecting resources, prospect research, data entry, etc
