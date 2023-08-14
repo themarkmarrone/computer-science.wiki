@@ -134,3 +134,14 @@
 - [Estimations techniques](https://github.com/themarkmarrone/computer-science/wiki/Estimations-techniques)
 - [Pre-sales estimation](https://github.com/themarkmarrone/computer-science/wiki/Pre-sales-estimation)
 - [Unclear requirements](https://github.com/themarkmarrone/computer-science/wiki/Unclear-requirements)
+
+### Planning, Delegation, Motivation, Conflicts, Leadership
+
+- [Task delegation](https://github.com/themarkmarrone/computer-science/wiki/Task-delegation)
+- [Motivation](https://github.com/themarkmarrone/computer-science/wiki/Motivation)
+- [Time management techniques](https://github.com/themarkmarrone/computer-science/wiki/Time-management)
+- [Onboarding process](https://github.com/themarkmarrone/computer-science/wiki/Onboarding)
+- [Conflicts](https://github.com/themarkmarrone/computer-science/wiki/Conflicts)
+- [Mentoring](https://github.com/themarkmarrone/computer-science/wiki/Mentoring)
+- [Negotiations techniques](https://github.com/themarkmarrone/computer-science/wiki/Negotiations)
+- [Effective meetings techniques](https://github.com/themarkmarrone/computer-science/wiki/Meetings)
