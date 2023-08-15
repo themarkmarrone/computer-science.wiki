@@ -8,4 +8,5 @@
 6. Provide an entry point to a project wiki, onboarding program or any
 7. Set up the nearest tasks and midterm plan
 8. Schedule a training/(s)
+
 All stuff like: description of the project, architecture, modules, not obvious solutions, installation process, CI/CD pipelines, branching strategies, environment(s), description of how to contribute and how to use the project, - should be in your project wiki.
