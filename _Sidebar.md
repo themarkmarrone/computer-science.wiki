@@ -145,3 +145,4 @@
 - [Mentoring](https://github.com/themarkmarrone/computer-science/wiki/Mentoring)
 - [Negotiations techniques](https://github.com/themarkmarrone/computer-science/wiki/Negotiations)
 - [Effective meetings techniques](https://github.com/themarkmarrone/computer-science/wiki/Meetings)
+- [Kick-off the project](https://github.com/themarkmarrone/computer-science/wiki/Kick-off)
