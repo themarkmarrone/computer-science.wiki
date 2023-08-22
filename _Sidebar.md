@@ -149,3 +149,5 @@
 
 ### Customer Relations
 
+- [Risk management](https://github.com/themarkmarrone/computer-science/wiki/Risk-management)
+- [Escalations](https://github.com/themarkmarrone/computer-science/wiki/Escalations)
