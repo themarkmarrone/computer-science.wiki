@@ -16,6 +16,24 @@ Progressive Web Apps are web applications that have been designed to be capable,
 - ***Service Worker*** - supports the offline work mode, background syncs, and push notifications typical for native apps. The service worker is a JavaScript file running separately from the web page/app. 
 - ***[Transport Layer Security (TLS)](https://github.com/themarkmarrone/computer-science/wiki/TLS)*** - TLS is the standard of secure and robust data exchange between two applications. The integrity of the data requires serving the website via HTTPS and installing an SSL certificate on a server.
 
+## Architecture
+1. Start with a fast web site
+2. Add App Shell Caching (App Shell - the group of resources that you need to  render the basic UI of web site):
+    - Use service workers
+    - Lets the app load immediately
+    - Lets the app works even without connection
+3. App installation support
+    - Use Web App Manifest
+    - Lets user install the app
+    - Create an icon on the home screen
+    - Create an immersive full-screen experience
+4. Add platform integration
+    - Use the browser's modern API
+    - Can add push notifications
+    - Can use hardware, sensors
+    - Can add payment
+    - Can integrate with other native apps
+
 ## Features
 
 - Full responsiveness and browser compatibility.
